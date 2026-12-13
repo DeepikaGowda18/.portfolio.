@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepika C (Deepika Gowda) — AIML Student &amp; Aspiring AI/ML Developer</title>
+  <meta name="description" content="Personal portfolio of Deepika C (Deepika Gowda), a first-year Artificial Intelligence and Machine Learning (AIML) undergraduate student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <canvas id="neural-canvas"></canvas>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Deepika C Home">
+        <span class="brand-mark">DC</span>
+        <span class="brand-text">DEEPIKA <span class="accent-text">C</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#goals" class="nav-link">Career Goals</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>First-Year AIML Undergraduate</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="name-line">DEEPIKA C</span>
+            <span class="aka-line">Deepika Gowda</span>
+          </h1>
+
+          <p class="hero-subtitle">AIML Student <span class="divider">|</span> Aspiring AI/ML Developer</p>
+
+          <p class="hero-intro">
+            "Hi, I'm an AIML student passionate about Artificial Intelligence, Machine Learning, and Technology. I enjoy learning new skills, building innovative projects, and exploring creative solutions to real-world problems. I'm always excited to learn and grow as a developer."
+          </p>
+
+          <div class="hero-actions">
+            <a href="#certifications" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card glass-card">
+            <div class="card-glow"></div>
+            <div class="terminal-bar">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-title">deepika_aiml.py</span>
+            </div>
+
+            <div class="terminal-body">
+              <pre class="code-block"><code><span class="kw">class</span> <span class="cls">DeveloperProfile</span>:
+    name <span class="op">=</span> <span class="str">"Deepika C (Deepika Gowda)"</span>
+    degree <span class="op">=</span> <span class="str">"AIML — First Year"</span>
+    focus <span class="op">=</span> [
+        <span class="str">"Artificial Intelligence"</span>,
+        <span class="str">"Machine Learning"</span>,
+        <span class="str">"Generative AI"</span>,
+        <span class="str">"Python &amp; C"</span>,
+    ]
+    mindset <span class="op">=</span> <span class="str">"Always learning &amp; building"</span></code></pre>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <span class="metric-value">1st Year</span>
+                <span class="metric-label">AIML Student</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">8+</span>
+                <span class="metric-label">Core Tech Skills</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">9</span>
+                <span class="metric-label">Verified Certificates</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- About, Education & Interests Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Profile</span>
+          <h2 class="section-title">About Me &amp; <span class="gradient-text">Academic Foundation</span></h2>
+          <p class="section-desc">Building a strong foundation in Artificial Intelligence, Machine Learning, and core computer science.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- About Me Card -->
+          <article class="glass-card about-card reveal">
+            <div class="card-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <h3>About Me</h3>
+            <p class="about-text">
+              I am a first-year student pursuing Artificial Intelligence and Machine Learning (AIML). I am passionate about learning new technologies and developing my technical knowledge.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-chip">Curiosity-Driven Learner</div>
+              <div class="highlight-chip">Problem Solver</div>
+              <div class="highlight-chip">AI Enthusiast</div>
+            </div>
+          </article>
+
+          <!-- Education Card -->
+          <article class="glass-card education-card reveal">
+            <div class="card-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Education</h3>
+            <dl class="edu-list">
+              <div class="edu-row">
+                <dt>Course</dt>
+                <dd>Artificial Intelligence and Machine Learning (AIML)</dd>
+              </div>
+              <div class="edu-row">
+                <dt>Year</dt>
+                <dd>First Year</dd>
+              </div>
+              <div class="edu-row">
+                <dt>Qualification</dt>
+                <dd>Undergraduate Student</dd>
+              </div>
+            </dl>
+          </article>
+
+          <!-- Interests Card -->
+          <article class="glass-card interests-card reveal">
+            <div class="card-icon-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Interests</h3>
+            <ul class="interests-list">
+              <li>
+                <span class="interest-bullet"></span>
+                <span>Artificial Intelligence and Machine Learning</span>
+              </li>
+              <li>
+                <span class="interest-bullet"></span>
+                <span>Python and C Programming</span>
+              </li>
+              <li>
+                <span class="interest-bullet"></span>
+                <span>Web Development</span>
+              </li>
+              <li>
+                <span class="interest-bullet"></span>
+                <span>Building Innovative Projects</span>
+              </li>
+              <li>
+                <span class="interest-bullet"></span>
+                <span>Exploring New Technologies</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-desc">Core technologies, programming languages, and AI domains I am actively learning and applying.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                <path d="M6 10v2a6 6 0 0 0 12 0v-2"></path>
+                <line x1="12" y1="18" x2="12" y2="22"></line>
+                <line x1="8" y1="22" x2="16" y2="22"></line>
+              </svg>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>Foundational AI concepts, intelligent systems, and real-world problem solving.</p>
+            <span class="skill-tag">Core Domain</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="18" cy="6" r="3"></circle>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="18" r="3"></circle>
+                <line x1="8.5" y1="7.5" x2="15.5" y2="16.5"></line>
+                <line x1="15.5" y1="7.5" x2="8.5" y2="16.5"></line>
+              </svg>
+            </div>
+            <h3>Machine Learning</h3>
+            <p>Applied ML fundamentals, pattern recognition, and predictive modeling concepts.</p>
+            <span class="skill-tag">Core Domain</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Python</h3>
+            <p>Primary language for AI/ML exploration, scripting, and algorithmic thinking.</p>
+            <span class="skill-tag">Programming</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <path d="M9 9h6v6H9z"></path>
+                <line x1="9" y1="2" x2="9" y2="4"></line>
+                <line x1="15" y1="2" x2="15" y2="4"></line>
+                <line x1="9" y1="20" x2="9" y2="22"></line>
+                <line x1="15" y1="20" x2="15" y2="22"></line>
+              </svg>
+            </div>
+            <h3>C Programming</h3>
+            <p>Structured programming, memory fundamentals, and logic building.</p>
+            <span class="skill-tag">Programming</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Building responsive, modern web interfaces with HTML, CSS, and JavaScript.</p>
+            <span class="skill-tag">Frontend</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Prompt Engineering</h3>
+            <p>Crafting structured prompts to guide LLMs for accurate, reliable outputs.</p>
+            <span class="skill-tag">AI Workflows</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Data Analytics</h3>
+            <p>Exploratory data analysis, risk profiling, and data-driven storytelling.</p>
+            <span class="skill-tag">Data</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Generative AI</h3>
+            <p>Applying GenAI tools and simulations for chatbots, analytics, and productivity.</p>
+            <span class="skill-tag">Emerging Tech</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Verified <span class="gradient-text">Certifications</span></h2>
+          <p class="section-desc">Industry-recognized courses, job simulations, and program credentials earned in AI, Machine Learning, and Data Analytics.</p>
+        </div>
+
+        <div class="cert-filters reveal" role="tablist" aria-label="Certificate categories">
+          <button class="filter-btn active" data-filter="featured" role="tab" aria-selected="true">Featured Certificates (4)</button>
+          <button class="filter-btn" data-filter="all" role="tab" aria-selected="false">All Certificates (9)</button>
+          <button class="filter-btn" data-filter="additional" role="tab" aria-selected="false">Additional Credentials (5)</button>
+        </div>
+
+        <div class="cert-grid" id="cert-grid">
+          <!-- Featured 1: CII -->
+          <article class="cert-card glass-card reveal" data-category="featured">
+            <div class="cert-thumb">
+              <img src="assets/certificates/cii-applied-ml-ai.jpg" alt="CII Foundation Course on Applied Machine Learning and AI Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="0" aria-label="View CII Applied Machine Learning and AI certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge">Featured · 30 Hours</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">CII · HP Centre for AI · INDIAai</span>
+                <span class="cert-date">Oct 7, 2026</span>
+              </div>
+              <h3 class="cert-title">Foundation Course on Applied Machine Learning and AI (30 Hours)</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="0">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Featured 2: Tata -->
+          <article class="cert-card glass-card reveal" data-category="featured">
+            <div class="cert-thumb">
+              <img src="assets/certificates/tata-genai-data-analytics.jpg" alt="Tata GenAI Powered Data Analytics Job Simulation Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="1" aria-label="View Tata GenAI Powered Data Analytics certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge">Featured · Simulation</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">Tata (Forage)</span>
+                <span class="cert-date">Nov 15, 2026</span>
+              </div>
+              <h3 class="cert-title">GenAI Powered Data Analytics Job Simulation</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="1">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Featured 3: Forage Resume Writing -->
+          <article class="cert-card glass-card reveal" data-category="featured">
+            <div class="cert-thumb">
+              <img src="assets/certificates/forage-resume-writing-ai.jpg" alt="Forage Resume Writing with AI Support Job Simulation Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="2" aria-label="View Forage Resume Writing with AI Support certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge">Featured · Simulation</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">Forage Foundations</span>
+                <span class="cert-date">Dec 2, 2026</span>
+              </div>
+              <h3 class="cert-title">Resume Writing with AI Support Job Simulation</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="2">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Featured 4: BCG X -->
+          <article class="cert-card glass-card reveal" data-category="featured">
+            <div class="cert-thumb">
+              <img src="assets/certificates/bcgx-genai-simulation.jpg" alt="BCG X GenAI Job Simulation Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="3" aria-label="View BCG X GenAI Job Simulation certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge">Featured · Simulation</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">BCG X (Forage)</span>
+                <span class="cert-date">Nov 18, 2026</span>
+              </div>
+              <h3 class="cert-title">BCG X – GenAI Job Simulation</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="3">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Additional 5: Forage AI in Workplace -->
+          <article class="cert-card glass-card hidden-cert" data-category="additional">
+            <div class="cert-thumb">
+              <img src="assets/certificates/forage-ai-workplace.jpg" alt="Forage Academy Using AI in the Workplace Job Simulation Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="4" aria-label="View Using AI in the Workplace certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge badge-secondary">Simulation</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">Forage Academy</span>
+                <span class="cert-date">Dec 2, 2026</span>
+              </div>
+              <h3 class="cert-title">Using AI in the Workplace Job Simulation</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="4">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Additional 6: Google Game On -->
+          <article class="cert-card glass-card hidden-cert" data-category="additional">
+            <div class="cert-thumb">
+              <img src="assets/certificates/google-game-on.jpg" alt="Google Student Ambassador Program Game On Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="5" aria-label="View Google Game On certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge badge-secondary">Google Program</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">Google Student Ambassador</span>
+                <span class="cert-date">Nov 28, 2026</span>
+              </div>
+              <h3 class="cert-title">Game On: Imagine the Impossible</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="5">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Additional 7: Google Top Fest Stall -->
+          <article class="cert-card glass-card hidden-cert" data-category="additional">
+            <div class="cert-thumb">
+              <img src="assets/certificates/google-top-fest-stall.jpg" alt="Google Top Fest Stall Creator Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="6" aria-label="View Google Top Fest Stall Creator certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge badge-secondary">Google Program</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">Google Student Ambassador</span>
+                <span class="cert-date">Oct 4, 2026</span>
+              </div>
+              <h3 class="cert-title">Top Fest Stall Creator: Build Your Fest Stall Edition</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="6">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Additional 8: Google Product Understanding -->
+          <article class="cert-card glass-card hidden-cert" data-category="additional">
+            <div class="cert-thumb">
+              <img src="assets/certificates/google-product-understanding.jpg" alt="Google Student Ambassador Product Understanding Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="7" aria-label="View Google Product Understanding certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge badge-secondary">Google Program</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">Google Student Ambassador</span>
+                <span class="cert-date">Oct 4, 2026</span>
+              </div>
+              <h3 class="cert-title">Product Understanding — Google Student Ambassador</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="7">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Additional 9: UNICEF Passport to Earning -->
+          <article class="cert-card glass-card hidden-cert" data-category="additional">
+            <div class="cert-thumb">
+              <img src="assets/certificates/unicef-communication-skills.jpg" alt="UNICEF Passport to Earning Communication Skills Certificate" loading="lazy" />
+              <div class="cert-overlay">
+                <button class="btn-view-overlay view-cert-btn" data-cert-index="8" aria-label="View Passport to Earning Communication Skills certificate">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <span class="cert-badge badge-secondary">100% Score</span>
+            </div>
+            <div class="cert-body">
+              <div class="cert-meta">
+                <span class="cert-issuer">UNICEF · YuWaah! (P2E)</span>
+                <span class="cert-date">Oct 17, 2026</span>
+              </div>
+              <h3 class="cert-title">Communication Skills — Passport to Earning</h3>
+              <button class="btn btn-cert view-cert-btn" data-cert-index="8">
+                <span>View Certificate</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Goals Section -->
+    <section id="goals" class="section">
+      <div class="container">
+        <div class="goals-banner glass-card reveal">
+          <div class="goals-content">
+            <span class="section-tag">Vision &amp; Direction</span>
+            <h2 class="section-title">Career <span class="gradient-text">Goals</span></h2>
+            <blockquote class="goals-quote">
+              "My goal is to become a skilled AI/ML Developer. I want to develop innovative AI solutions, work on real-world projects, and continuously improve my technical skills."
+            </blockquote>
+          </div>
+
+          <div class="goals-pillars">
+            <div class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h3>Innovative AI Solutions</h3>
+              <p>Designing thoughtful, human-centered applications powered by machine learning and generative AI.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h3>Real-World Projects</h3>
+              <p>Applying academic knowledge to practical challenges that create measurable value.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h3>Continuous Growth</h3>
+              <p>Expanding proficiency across Python, C, algorithms, and modern AI frameworks every day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-desc">Open to learning opportunities, technical discussions, and collaborations in AI &amp; Machine Learning.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-lead">Feel free to reach out via email or connect with me on LinkedIn and GitHub.</p>
+
+            <div class="contact-links">
+              <a href="mailto:deepikac.aiml@gmail.com" class="contact-link-card" id="email-link">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="label">Email</span>
+                  <span class="value">deepikac.aiml@gmail.com</span>
+                </div>
+                <button type="button" class="copy-btn" data-copy="deepikac.aiml@gmail.com" aria-label="Copy email address" title="Copy email">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                </button>
+              </a>
+
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="label">LinkedIn</span>
+                  <span class="value">Connect on LinkedIn</span>
+                </div>
+                <span class="external-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a href="https://github.com/DeepikaGowda18" target="_blank" rel="noopener noreferrer" class="contact-link-card">
+                <div class="contact-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </div>
+                <div class="contact-link-text">
+                  <span class="label">GitHub</span>
+                  <span class="value">Explore GitHub Profile</span>
+                </div>
+                <span class="external-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Collaboration, mentorship, or inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">DC</span>
+        <span>Deepika C (Deepika Gowda) · AIML Undergraduate</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Deepika C. Crafted with precision.</p>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close certificate viewer">&times;</button>
+      <div class="modal-image-wrap">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <span class="cert-badge" id="modal-badge"></span>
+        <h3 id="modal-title"></h3>
+        <p class="modal-issuer" id="modal-issuer"></p>
+        <p class="modal-date" id="modal-date"></p>
+        <p class="modal-details" id="modal-details"></p>
+        <div class="modal-actions">
+          <button class="btn btn-secondary btn-sm" id="modal-prev" aria-label="Previous certificate">&larr; Previous</button>
+          <a class="btn btn-primary btn-sm" id="modal-open-raw" href="" target="_blank" rel="noopener noreferrer">Open Full Size</a>
+          <button class="btn btn-secondary btn-sm" id="modal-next" aria-label="Next certificate">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
