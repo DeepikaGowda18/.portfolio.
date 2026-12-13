@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepika C | AIML Student | Aspiring AI/ML Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#05060f;--card:#0f1226;--purple:#7c3aed;--blue:#2563eb;--cyan:#06b6d4;--text:#eef2ff;--muted:#a5b4fc}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;scroll-behavior:smooth}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:rgba(5,6,15,.85);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px}
+.logo span{background:linear-gradient(90deg,#a78bfa,#60a5fa,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:600}
+.nav-links a:hover{color:#a78bfa}
+.btn{padding:12px 22px;border-radius:999px;font-weight:700;font-size:14px;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:.3s}
+.btn-primary{background:linear-gradient(90deg,#7c3aed,#2563eb);color:#fff;box-shadow:0 10px 30px rgba(124,58,237,.4)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 35px rgba(124,58,237,.6)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.25)}
+.btn-ghost:hover{background:#fff;color:#000}
+section{padding:95px 6% 60px;max-width:1200px;margin:auto}
+.hero{display:flex;align-items:center;gap:50px;padding-top:140px;min-height:92vh}
+.hero-left{flex:1.2}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(124,58,237,.15);border:1px solid rgba(167,139,250,.4);padding:8px 14px;border-radius:999px;font-size:12px;font-weight:700;color:#c4b5fd;letter-spacing:.5px}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:62px;line-height:1;margin:18px 0 8px}
+.hero h1 span{background:linear-gradient(90deg,#a78bfa,#60a5fa,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero h2{font-size:19px;color:#e0e7ff;font-weight:600;margin-bottom:16px}
+.hero p{color:#c7d2fe;line-height:1.7;font-size:16px;max-width:560px}
+.hero-btns{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:18px;margin-top:32px;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid rgba(255,255,255,.08);padding:14px 18px;border-radius:16px;min-width:140px}
+.stat b{font-size:22px;display:block}
+.stat span{font-size:12px;color:var(--muted)}
+.hero-right{flex:.8;text-align:center}
+.profile-card{background:linear-gradient(180deg,#1e1b4b,#0f1226);border:1px solid rgba(167,139,250,.3);border-radius:28px;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.5);position:relative;overflow:hidden}
+.profile-card:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(124,58,237,.4),transparent 60%)}
+.avatar{width:150px;height:150px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#2563eb,#06b6d4);display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:800;margin:10px auto 16px;border:4px solid #fff;position:relative;z-index:1}
+.profile-card h3{font-size:24px;position:relative;z-index:1}
+.profile-card p{color:#c7d2fe;font-size:14px;margin-top:6px;position:relative;z-index:1}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px;position:relative;z-index:1}
+.tags span{background:rgba(255,255,255,.1);padding:7px 11px;border-radius:999px;font-size:12px;font-weight:600}
+.socials{display:flex;justify-content:center;gap:12px;margin-top:18px;position:relative;z-index:1}
+.socials a{width:42px;height:42px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;font-size:18px}
+.socials a:hover{background:#7c3aed;color:#fff}
+.sec-title{text-align:center;margin-bottom:8px}
+.sec-title h2{font-family:'Space Grotesk',sans-serif;font-size:36px}
+.sec-title h2 span{color:#a78bfa}
+.sec-title p{color:#a5b4fc;margin-top:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#7c3aed;box-shadow:0 15px 40px rgba(124,58,237,.25)}
+.card h3{font-size:19px;margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.card p,.card li{color:#cbd5e1;line-height:1.7;font-size:15px}
+.card ul{list-style:none}
+.card li{padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+.card li:last-child{border:none}
+.pill{display:inline-block;background:rgba(6,182,212,.15);color:#67e8f9;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;margin:4px 4px 0 0}
+.edu-icon{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#7c3aed,#2563eb);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+/* Certificates */
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:30px}
+.cert-card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:22px;overflow:hidden;transition:.3s}
+.cert-card:hover{transform:translateY(-6px);border-color:#a78bfa;box-shadow:0 15px 40px rgba(124,58,237,.3)}
+.cert-img{height:230px;background:#1e1b4b;overflow:hidden;position:relative}
+.cert-img img{width:100%;height:100%;object-fit:cover;cursor:pointer}
+.cert-img .no-img{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#c4b5fd;text-align:center;padding:20px}
+.cert-img .no-img i{font-size:48px;margin-bottom:10px}
+.cert-body{padding:20px}
+.cert-body small{color:#67e8f9;font-weight:700;letter-spacing:.5px;text-transform:uppercase;font-size:11px}
+.cert-body h3{font-size:17px;line-height:1.4;margin:8px 0 6px}
+.cert-body p{color:#94a3b8;font-size:13px}
+.cert-btns{display:flex;gap:10px;margin-top:14px}
+.cert-btns a{flex:1;text-align:center;padding:10px;border-radius:999px;font-size:13px;font-weight:700}
+.view-btn{background:#fff;color:#111}
+.down-btn{background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff}
+.goal-box{background:linear-gradient(135deg,#4c1d95,#1e3a8a
